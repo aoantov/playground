@@ -1,5 +1,13 @@
 #include <iostream>
 
+/*
+ * Explanation:
+ * Fib(n) = fib(n-1) + fib(n-2)
+ * the recurrence is provided in the problem description.
+ * we can only optimize it by limiting the amount of memory used and time it
+ * takes by utilizing said memory.
+ */
+
 class Solution {
 public:
   // 0 -> 0 , 1-> 1, 2-> 1, 3 -> 2

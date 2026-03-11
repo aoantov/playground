@@ -3,6 +3,27 @@
 
 using namespace std;
 
+/*
+ * Explanation:
+ * The explanation is similar to the first "paths" problem.
+ * The change is that there is a number of rocks that cannot be counted as paths
+ * i.e rock we cannot pass.
+ *
+ * we cannot get to the i,j cell if it has a rock because we cannot pass the
+ * rock. For the base cases for first row all columns and first column all rows
+ * the issue changes in the sense:
+ * if a rock is in the path of the robot he cannot go around,because he can only
+ * go down or right. So if there is a rock he cannot get to the cells after the
+ * rock.
+ *
+ * For the recurrence we can use the same recurrence as in the previous problem.
+ * We have to change only the number of paths for blocked i,j locations
+ * The rock will probably be in the central rows and cols so it can potentially
+ * be passed, but it's position cannot be attained.
+ *
+ * Note: It might be better to use recursion in this problem as iterative fills
+ * all positions. which probably is not optimal
+ */
 class Solution {
 public:
   int uniquePathsWithObstacles(vector<vector<int>> &obstacleGrid) {

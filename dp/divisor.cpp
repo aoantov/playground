@@ -87,9 +87,10 @@ public:
 int main(int argc, char *argv[]) {
   Solution s;
 
+  // TODO: not complete
   std::cout << "Result for 2: " << s.divisorGame(2) << std::endl;
   std::cout << "Result for 3: " << s.divisorGame(3) << std::endl;
-  std::cout << "Result for 3: " << s.divisorGame(196) << std::endl;
+  std::cout << "Result for 196: " << s.divisorGame(196) << std::endl;
 
   return 0;
 }

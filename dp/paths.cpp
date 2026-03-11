@@ -1,5 +1,20 @@
 #include <iostream>
 
+/*
+ * Explanation:
+ * Robot can only move right or down.
+ * We can start thinking of it from the end to the start.
+ * Guess and check all possible quesses.
+ * dp[i][j] -> ways to get to cell i,j
+ * the number of possible paths to i,j cell will be the
+ * number of ways to get to cell i-1,j and we go down , plus
+ * the number of ways to get to cell i , j-1 and we go right.
+ *
+ * We are setting the first column all rows and the first row all columns to 1
+ * as we can get to them only by going constantly down or constantly right which
+ * is 1 and only 1 path each.
+ */
+
 class Solution {
 public:
   int uniquePaths(int m, int n) {

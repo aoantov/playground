@@ -8,6 +8,18 @@
  * You can either start from the step with index 0, or the step with index 1.
  * Return the minimum cost to reach the top of the floor.
  */
+/*
+ * Explanation:
+ * We start from either 1st or 0th step , when  we just we add the cost of the
+ * step we are currently jumping from.
+ * Thinking from the end to the start:
+ * The minimum cost to get to step i is the minimum of the minimum cost to get
+ * to step i-1 and minimum cost to get to step i-2, but we take into account the
+ * cost to jump from i-1 and i-2.
+ * 0 -> 1,2 (we do not count the 1st step because then the amount of jumps will
+ * be the ones starting from the 1st step and we should not count them twice)
+ * 1 -> 2,3
+ */
 class Solution {
 public:
   int minCostClimbingStairs(std::vector<int> &cost) {

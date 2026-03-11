@@ -1,5 +1,9 @@
 #include <iostream>
 
+/*
+ *  Explanation: Refer to the fib.cpp explanation.
+ *  It is the same,but using the three previous numbers
+ */
 class Solution {
 public:
   int tribonacci(int n) {
